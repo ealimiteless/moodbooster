@@ -1,11 +1,11 @@
 {
-  "app_name": "MoodBooster",
-  "version": "1.0",
-  "ads_config": {
+  "ads_configuration": {
     "is_ads_enabled": true,
-    "app_open_id": "ca-app-pub-6335103216414556/1377479358",
-    "banner_id": "ca-app-pub-6335103216414556/7612074008",
-    "interstitial_id": "ca-app-pub-6335103216414556/2100368235",
-    "native_id": "ca-app-pub-6335103216414556/3409105110"
+    "banner_ad_unit_id": "ca-app-pub-6335103216414556/7612074008",
+    "interstitial_ad_unit_id": "ca-app-pub-6335103216414556/2100368235",
+    "native_ad_unit_id": "ca-app-pub-6335103216414556/3409105110",
+    "app_open_ad_unit_id": "ca-app-pub-6335103216414556/1377479358",
+    "interval_interstitial": 3,
+    "min_version_code": 10
   }
 }
